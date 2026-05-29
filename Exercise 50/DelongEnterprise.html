@@ -1,0 +1,156 @@
+<html>
+    <head>
+        <title>DelongEnterprise</title>
+    </head>
+    <body style="background-color: lightcyan; padding: 20px; border: 1px solid blue;">
+        <img src="images/DeLong.jpg" alt="Delong Enterprise Logo" style="display: block; margin-left: auto; margin-right: auto; width: 50%;">
+         <h1 style="text-align: left;">Travel Expense Report</h1>
+         <hr>
+            <form>
+             <table border="0">
+                <tr>
+                    <td>
+                        <label for="firstname">1) First Name:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="firstname" name="firstname">
+                    </td>
+
+                    <td>
+                        <label for="lastname">Last Name:</label>
+                    </td>
+
+                    <td>
+                        <input type="text" id="lastname" name="lastname">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="Social Security">2) Social Security Number:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="social_security" name="social_security" >
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Department">3) Department:</label>
+                    </td>
+                    <td>
+                        <select id ="department" name="department" onchange="form.selected.value = this.value;">
+                            <option value="Accounting">Accounting</option>
+                            <option value="Human Resources">Human Resources</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Sales">Sales</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+                    <p for="Purpose">4) Describe the purpose of your trip.</p>
+                        <textarea id="purpose" name="purpose" rows="4" cols="120"></textarea>
+                    <br>
+                    <p for="Expenses">5) Itemize your travel expenses</p>
+            <table border="1" >
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="date">
+                    </td>
+
+                    <td>
+                        <input type="text">
+                    </td>
+
+                    <td>
+                        <select>
+                            <option>Meal</option>
+                            <option>Hotel</option>
+                            <option>Transportation</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="date">
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                    <td>
+                        <select>
+                            <option>Meal</option>
+                            <option>Hotel</option>
+                            <option>Transportation</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="date">
+                    </td>
+
+                    <td>
+                        <input type="text">
+                    </td>
+
+                    <td>
+                        <select>
+                            <option>Meal</option>
+                            <option>Hotel</option>
+                            <option>Transportation</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="date">
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                    <td>
+                        <select>
+                            <option>Meal</option>
+                            <option>Hotel</option>
+                            <option>Transportation</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="text">
+                    </td>
+                </tr>
+            </table>
+            <br>
+            <p for="Submission">6) Have you submitted your receipts?
+                <input type="radio" id="yes" name="receipt">
+                <label for="yes">Yes</label>
+                <input type="radio" id="no" name="receipt">
+                <label for="no">No</label></p>
+                <br>
+                <input type="submit" value="Submit travel expenses">
+                <input type="reset" value="Reset">
+        </form>
+
+        <br>
+
+        <p>
+            Questions? Contact Debbie Larson in Accounting (ext. 2150).
+        </p>
+
+    </body>
+    </html>
